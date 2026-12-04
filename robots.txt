@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moaaz-v7-elzoz.github.io/sitemap.xml
